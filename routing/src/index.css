@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+h1{
+  font-size: 100px;
+  position: absolute;
+  transform: translate(-50%,-50%);
+  top:50%;
+  left: 50%;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+
+/* //basic routing css */
+
+/* *{
+  margin:0;
+  padding: 0;
+  color: white;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+body{
+
+  background-color: black;
+}
+
+.nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding:20px 30px;
+  background-color: lightblue;
+}
+.nav div{
+  display: flex;
+  align-items: center;
+  gap:40px;
+}
+.nav div a{
+  text-decoration: none;
+} */

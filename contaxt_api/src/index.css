@@ -1,0 +1,32 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+
+/* if theme will be change bg of nav will be changed */
+.light{
+  background-color: aquamarine;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;
+}
+.dark{
+  background-color: lightsalmon;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;
+}
+.nav2{
+  display: flex;
+  gap:25px;
+  align-items: center;
+}

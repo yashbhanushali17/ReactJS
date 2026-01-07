@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+.parent{
+    min-height: 100vh;
+    width: 100%;
+    background-color: black;
+    padding: 30px;
+    display: flex;
+    gap:30px;
+    flex-wrap: wrap;
+}
+.card{
+    height: 330px;
+    width: 280px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 30px;
+    display: flex; 
+    /*1 step for gap between all three sections first we give display  flex and all three sections will arrange in row will look bad at first */
+    flex-direction: column;
+    /*2 step we will give flex direction column so that all three sections will arrange in column */
+    justify-content: space-between;
+    /*3 step we will give justify content space between so that all three sections will get space between them */
+}
+.card .top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.top img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid #dadada;
+    padding: 2px;
+}
+.top button{
+    display: flex;
+    align-items: center;
+    border: 1px solid #dadada;
+    padding: 4px 8px;
+    font-size: 13px;
+    border-radius: 5px;
+    gap:3px;
+    background-color: #f8f3f3;
+
+}
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #c7bdbdec;
+    padding-top: 15px;
+}
+.center h3{
+    font-size: 18px;
+    font-weight: 600;
+}
+.center h3 span{
+    font-size: 9px;
+    font-weight: 400;
+    color: #b8b8b8;
+}
+.center h2{
+    font-size: 20px;
+}
+.center .tag{
+    display: flex;
+    gap:10px;
+    margin-top: 7px;
+}
+.center .tag h4{
+    font-size: 12px;
+    background-color: #dadada;
+    color: black;
+    padding: 3px 6px;
+    font-weight: 500;
+    border-radius: 3px;
+}
+.bottom button{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+.bottom h3{
+    font-size: 17px;
+
+}
+.bottom p{
+    font-size: 10px;
+    color: #8b8b8b;
+}
